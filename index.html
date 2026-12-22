@@ -4,17 +4,84 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#18283d" />
-    <title>Answers House — прототип</title>
+    <title>House of answers — детективный платформер | Демо</title>
+    <meta
+      name="description"
+      content="Сыграйте в демо House of answers: исследуйте лесную сторожку и охотничий домик, находите улики, связывайте факты и раскройте тайну исчезновения землемера."
+    />
+    <meta
+      property="og:title"
+      content="House of answers — детективный платформер"
+    />
+    <meta
+      property="og:description"
+      content="Бесплатное браузерное демо: исследуйте мир, собирайте улики и раскройте тайну исчезновения землемера."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://akromd.github.io/answers-house-demo/assets/branding/title.png"
+    />
+    <meta
+      property="og:url"
+      content="https://akromd.github.io/answers-house-demo/"
+    />
+    <link rel="canonical" href="https://akromd.github.io/answers-house-demo/" />
+    <link rel="preload" as="image" href="./assets/branding/title.png" />
     <link rel="preload" as="image" href="./assets/hud/journal-shell.png" />
     <link rel="preload" as="image" href="./assets/hud/item-shell.png" />
     <link rel="preload" as="image" href="./assets/quest/evidence-board.png" />
-    <script type="module" crossorigin src="./assets/index-CG0GI3Z9.js"></script>
+    <script type="module" crossorigin src="./assets/index-lC8hWEpM.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/phaser-eL7LpAS9.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-B1DEevc5.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DBLB5Z0p.css">
   </head>
   <body>
     <main>
-      <div id="game" aria-label="Лесная локация с охотничьим домиком"></div>
+      <div id="game" aria-label="House of answers — детективный платформер">
+        <section
+          class="loading-screen"
+          aria-label="Загрузка House of answers"
+          aria-busy="true"
+        >
+          <img
+            class="loading-logo"
+            src="./assets/branding/title.png"
+            alt="House of answers"
+            fetchpriority="high"
+            width="1784"
+            height="892"
+          />
+          <p class="loading-caption">У каждого следа есть своя история</p>
+          <progress
+            class="loading-progress"
+            max="100"
+            value="0"
+            aria-label="Прогресс загрузки игры"
+          ></progress>
+          <p class="loading-status" role="status">Загрузка… 0%</p>
+          <button class="loading-start" type="button" hidden>
+            Начать игру
+          </button>
+          <button class="loading-retry" type="button" hidden>
+            Повторить загрузку
+          </button>
+        </section>
+        <span class="demo-watermark" aria-hidden="true">DEMO</span>
+      </div>
+      <footer class="game-about">
+        <h1>House of answers — детективный платформер</h1>
+        <p>
+          Исследуйте мир, находите улики и раскрывайте тайны. Новости игры и
+          отзывы —
+          <a
+            href="https://t.me/Akromd"
+            target="_blank"
+            rel="me noopener noreferrer"
+            >Telegram-канал @Akromd</a
+          >.
+        </p>
+      </footer>
+      <noscript>Для запуска игры включите JavaScript в браузере.</noscript>
     </main>
   </body>
 </html>
